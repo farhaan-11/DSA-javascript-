@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0056-merge-intervals](https://github.com/farhaan-11/DSA-javascript-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/farhaan-11/DSA-javascript-/tree/master/0057-insert-interval) |
+| [0073-set-matrix-zeroes](https://github.com/farhaan-11/DSA-javascript-/tree/master/0073-set-matrix-zeroes) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/farhaan-11/DSA-javascript-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/farhaan-11/DSA-javascript-/tree/master/0128-longest-consecutive-sequence) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/farhaan-11/DSA-javascript-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/farhaan-11/DSA-javascript-/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0073-set-matrix-zeroes](https://github.com/farhaan-11/DSA-javascript-/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/farhaan-11/DSA-javascript-/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/farhaan-11/DSA-javascript-/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/farhaan-11/DSA-javascript-/tree/master/0217-contains-duplicate) |
@@ -217,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/farhaan-11/DSA-javascript-/tree/master/0128-longest-consecutive-sequence) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/farhaan-11/DSA-javascript-/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
