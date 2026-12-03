@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/farhaan-11/DSA-javascript-/tree/master/0015-3sum) |
+| [0031-next-permutation](https://github.com/farhaan-11/DSA-javascript-/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/0033-search-in-rotated-sorted-array) |
 | [0054-spiral-matrix](https://github.com/farhaan-11/DSA-javascript-/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/farhaan-11/DSA-javascript-/tree/master/0056-merge-intervals) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/farhaan-11/DSA-javascript-/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/farhaan-11/DSA-javascript-/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0031-next-permutation](https://github.com/farhaan-11/DSA-javascript-/tree/master/0031-next-permutation) |
 | [0125-valid-palindrome](https://github.com/farhaan-11/DSA-javascript-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/farhaan-11/DSA-javascript-/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/farhaan-11/DSA-javascript-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
