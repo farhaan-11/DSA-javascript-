@@ -3,6 +3,15 @@
  */
 var NumArray = function(nums) {
     this.nums=nums
+    this.prefix=new Array(nums.length).fill(0)
+
+    create_prefix=()=>{
+        this.prefix[0]=nums[0]
+        for(let i=1; i<nums.length; i++){
+            this.prefix[i]=this.prefix[i-1]+nums[i]
+        }
+    }
+    create_prefix()
 };
 
 /** 
@@ -11,14 +20,21 @@ var NumArray = function(nums) {
  * @return {number}
  */
 NumArray.prototype.sumRange = function(left, right) {
-    let sum=0;
+   
+//    Approach 1 ----
+    // let sum=0;
 
-    while(left<=right){
-        sum+=this.nums[left]
-        left++
-    }
+    // while(left<=right){
+    //     sum+=this.nums[left]
+    //     left++
+    // }
 
-    return sum
+    //  Approach 2 --
+
+    if(left==0) return this.prefix[right]
+
+    return this.prefix[right] - this.prefix[left -1]
+
 };
 
 /** 
