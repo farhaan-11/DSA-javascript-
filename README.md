@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/farhaan-11/DSA-javascript-/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/farhaan-11/DSA-javascript-/tree/master/0875-koko-eating-bananas) |
+| [0881-boats-to-save-people](https://github.com/farhaan-11/DSA-javascript-/tree/master/0881-boats-to-save-people) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Prefix Sum
 |  |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/farhaan-11/DSA-javascript-/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/farhaan-11/DSA-javascript-/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/farhaan-11/DSA-javascript-/tree/master/0451-sort-characters-by-frequency) |
+| [0881-boats-to-save-people](https://github.com/farhaan-11/DSA-javascript-/tree/master/0881-boats-to-save-people) |
 ## String
 |  |
 | ------- |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/farhaan-11/DSA-javascript-/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/farhaan-11/DSA-javascript-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0567-permutation-in-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0567-permutation-in-string) |
+| [0881-boats-to-save-people](https://github.com/farhaan-11/DSA-javascript-/tree/master/0881-boats-to-save-people) |
 ## Binary Search
 |  |
 | ------- |
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0011-container-with-most-water) |
+| [0881-boats-to-save-people](https://github.com/farhaan-11/DSA-javascript-/tree/master/0881-boats-to-save-people) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -251,4 +255,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/farhaan-11/DSA-javascript-/tree/master/0380-insert-delete-getrandom-o1) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/farhaan-11/DSA-javascript-/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
