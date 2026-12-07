@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/farhaan-11/DSA-javascript-/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/farhaan-11/DSA-javascript-/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/0033-search-in-rotated-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0042-trapping-rain-water) |
 | [0054-spiral-matrix](https://github.com/farhaan-11/DSA-javascript-/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/farhaan-11/DSA-javascript-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/farhaan-11/DSA-javascript-/tree/master/0057-insert-interval) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/farhaan-11/DSA-javascript-/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/farhaan-11/DSA-javascript-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/farhaan-11/DSA-javascript-/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/farhaan-11/DSA-javascript-/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/farhaan-11/DSA-javascript-/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/farhaan-11/DSA-javascript-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/farhaan-11/DSA-javascript-/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/farhaan-11/DSA-javascript-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/farhaan-11/DSA-javascript-/tree/master/0198-house-robber) |
@@ -118,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/farhaan-11/DSA-javascript-/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/farhaan-11/DSA-javascript-/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
@@ -133,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
 ## Linked List
 |  |
