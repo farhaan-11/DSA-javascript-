@@ -4,24 +4,20 @@
  * @return {number}
  */
 var minSubArrayLen = function(target, nums) {
-    let length = Infinity
-    let prefix=0;
-    let i=0;
-    let j=0;
+     let minLength = Infinity;
+    let currentSum = 0;
+    let i = 0;
+    let j = 0;
 
-    while(j<nums.length){
-        prefix+=nums[j]
-
-        while(target<=prefix){
-            length = Math.min(j-i+1, length)
-
-            prefix = prefix - nums[i]
-            i++
+    while (j < nums.length) {
+        currentSum += nums[j];
+        while (currentSum >= target) {
+            minLength = Math.min(minLength, j - i + 1);
+            currentSum -= nums[i];
+            i++;
         }
-        j++
+        j++;
     }
-
-    if(length ==  Infinity) return 0
-
-    return length
+    return minLength === Infinity ? 0 : minLength;
+    
 };
