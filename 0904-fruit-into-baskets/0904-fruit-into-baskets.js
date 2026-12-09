@@ -12,28 +12,23 @@ var totalFruit = function(fruits) {
 
     while(j<fruits.length){
 
-        if(map.has(fruits[j])){
-            let val = map.get(fruits[j])
-            val+=1
-            map.set(fruits[j],val)
+       
+          map.set(fruits[j],j)
             
             
-        }else{
-            
-            map.set(fruits[j],1)
-        }
-        
+       
 
-        while(map.size>2){
-          let count = map.get(fruits[i]) 
-          count-=1
-          map.set(fruits[i],count)
-          if(count==0){
+        if(map.size>2){
+            while(fruits[i]==fruits[j-1]){
+                i++
+            }
+          let idx = map.get(fruits[i]) + 1
+        
             map.delete(fruits[i])
-          }
+          
             
             
-            i++
+            i=idx
         }
 
         if(2 >= map.size){
