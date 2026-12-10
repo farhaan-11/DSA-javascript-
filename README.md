@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/farhaan-11/DSA-javascript-/tree/master/0303-range-sum-query-immutable) |
 | [0347-top-k-frequent-elements](https://github.com/farhaan-11/DSA-javascript-/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/farhaan-11/DSA-javascript-/tree/master/0380-insert-delete-getrandom-o1) |
+| [0503-next-greater-element-ii](https://github.com/farhaan-11/DSA-javascript-/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/farhaan-11/DSA-javascript-/tree/master/0704-binary-search) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/farhaan-11/DSA-javascript-/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/farhaan-11/DSA-javascript-/tree/master/0155-min-stack) |
+| [0503-next-greater-element-ii](https://github.com/farhaan-11/DSA-javascript-/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0042-trapping-rain-water) |
+| [0503-next-greater-element-ii](https://github.com/farhaan-11/DSA-javascript-/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
 ## Linked List
 |  |
