@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/farhaan-11/DSA-javascript-/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/farhaan-11/DSA-javascript-/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2295-replace-elements-in-an-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Prefix Sum
 |  |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/farhaan-11/DSA-javascript-/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2295-replace-elements-in-an-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sorting
 |  |
@@ -282,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/farhaan-11/DSA-javascript-/tree/master/0054-spiral-matrix) |
+| [2295-replace-elements-in-an-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/2295-replace-elements-in-an-array) |
 ## Randomized
 |  |
 | ------- |
