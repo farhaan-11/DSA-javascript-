@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/farhaan-11/DSA-javascript-/tree/master/0155-min-stack) |
 | [0503-next-greater-element-ii](https://github.com/farhaan-11/DSA-javascript-/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/farhaan-11/DSA-javascript-/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -156,12 +157,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/farhaan-11/DSA-javascript-/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/farhaan-11/DSA-javascript-/tree/master/0303-range-sum-query-immutable) |
 | [0380-insert-delete-getrandom-o1](https://github.com/farhaan-11/DSA-javascript-/tree/master/0380-insert-delete-getrandom-o1) |
+| [0901-online-stock-span](https://github.com/farhaan-11/DSA-javascript-/tree/master/0901-online-stock-span) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0042-trapping-rain-water) |
 | [0503-next-greater-element-ii](https://github.com/farhaan-11/DSA-javascript-/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/farhaan-11/DSA-javascript-/tree/master/0901-online-stock-span) |
 ## Linked List
 |  |
 | ------- |
@@ -287,4 +290,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/farhaan-11/DSA-javascript-/tree/master/0881-boats-to-save-people) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/farhaan-11/DSA-javascript-/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
