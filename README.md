@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/farhaan-11/DSA-javascript-/tree/master/0704-binary-search) |
+| [0735-asteroid-collision](https://github.com/farhaan-11/DSA-javascript-/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/farhaan-11/DSA-javascript-/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/farhaan-11/DSA-javascript-/tree/master/0881-boats-to-save-people) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0042-trapping-rain-water) |
 | [0155-min-stack](https://github.com/farhaan-11/DSA-javascript-/tree/master/0155-min-stack) |
 | [0503-next-greater-element-ii](https://github.com/farhaan-11/DSA-javascript-/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/farhaan-11/DSA-javascript-/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/farhaan-11/DSA-javascript-/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
@@ -284,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/farhaan-11/DSA-javascript-/tree/master/0054-spiral-matrix) |
+| [0735-asteroid-collision](https://github.com/farhaan-11/DSA-javascript-/tree/master/0735-asteroid-collision) |
 | [2295-replace-elements-in-an-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/2295-replace-elements-in-an-array) |
 ## Randomized
 |  |
