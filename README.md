@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/farhaan-11/DSA-javascript-/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/farhaan-11/DSA-javascript-/tree/master/1004-max-consecutive-ones-iii) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/farhaan-11/DSA-javascript-/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/farhaan-11/DSA-javascript-/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2295-replace-elements-in-an-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/farhaan-11/DSA-javascript-/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/farhaan-11/DSA-javascript-/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/farhaan-11/DSA-javascript-/tree/master/1004-max-consecutive-ones-iii) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/farhaan-11/DSA-javascript-/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 ## Greedy
 |  |
 | ------- |
