@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/farhaan-11/DSA-javascript-/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/farhaan-11/DSA-javascript-/tree/master/0347-top-k-frequent-elements) |
 | [0380-insert-delete-getrandom-o1](https://github.com/farhaan-11/DSA-javascript-/tree/master/0380-insert-delete-getrandom-o1) |
+| [0387-first-unique-character-in-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/farhaan-11/DSA-javascript-/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/farhaan-11/DSA-javascript-/tree/master/0451-sort-characters-by-frequency) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/farhaan-11/DSA-javascript-/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/farhaan-11/DSA-javascript-/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/farhaan-11/DSA-javascript-/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/farhaan-11/DSA-javascript-/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/farhaan-11/DSA-javascript-/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/farhaan-11/DSA-javascript-/tree/master/0451-sort-characters-by-frequency) |
 ## Quicksort
 |  |
@@ -313,4 +316,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/farhaan-11/DSA-javascript-/tree/master/0901-online-stock-span) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
