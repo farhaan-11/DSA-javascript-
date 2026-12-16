@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/farhaan-11/DSA-javascript-/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2295-replace-elements-in-an-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/2295-replace-elements-in-an-array) |
+| [2351-first-letter-to-appear-twice](https://github.com/farhaan-11/DSA-javascript-/tree/master/2351-first-letter-to-appear-twice) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sorting
 |  |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/farhaan-11/DSA-javascript-/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0567-permutation-in-string) |
+| [2351-first-letter-to-appear-twice](https://github.com/farhaan-11/DSA-javascript-/tree/master/2351-first-letter-to-appear-twice) |
 ## Two Pointers
 |  |
 | ------- |
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/farhaan-11/DSA-javascript-/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/farhaan-11/DSA-javascript-/tree/master/0451-sort-characters-by-frequency) |
+| [2351-first-letter-to-appear-twice](https://github.com/farhaan-11/DSA-javascript-/tree/master/2351-first-letter-to-appear-twice) |
 ## Quicksort
 |  |
 | ------- |
@@ -320,4 +323,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0387-first-unique-character-in-a-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2351-first-letter-to-appear-twice](https://github.com/farhaan-11/DSA-javascript-/tree/master/2351-first-letter-to-appear-twice) |
 <!---LeetCode Topics End-->
