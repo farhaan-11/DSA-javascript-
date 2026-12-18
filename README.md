@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/farhaan-11/DSA-javascript-/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/farhaan-11/DSA-javascript-/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/farhaan-11/DSA-javascript-/tree/master/0141-linked-list-cycle) |
+| [0205-isomorphic-strings](https://github.com/farhaan-11/DSA-javascript-/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/farhaan-11/DSA-javascript-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/farhaan-11/DSA-javascript-/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/farhaan-11/DSA-javascript-/tree/master/0347-top-k-frequent-elements) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/farhaan-11/DSA-javascript-/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/farhaan-11/DSA-javascript-/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/farhaan-11/DSA-javascript-/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/farhaan-11/DSA-javascript-/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/farhaan-11/DSA-javascript-/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0387-first-unique-character-in-a-string) |
 | [0394-decode-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0394-decode-string) |
