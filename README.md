@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/farhaan-11/DSA-javascript-/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0560-subarray-sum-equals-k) |
+| [0605-can-place-flowers](https://github.com/farhaan-11/DSA-javascript-/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/farhaan-11/DSA-javascript-/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/farhaan-11/DSA-javascript-/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0011-container-with-most-water) |
+| [0605-can-place-flowers](https://github.com/farhaan-11/DSA-javascript-/tree/master/0605-can-place-flowers) |
 | [0881-boats-to-save-people](https://github.com/farhaan-11/DSA-javascript-/tree/master/0881-boats-to-save-people) |
 ## Dynamic Programming
 |  |
