@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/farhaan-11/DSA-javascript-/tree/master/2351-first-letter-to-appear-twice) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/farhaan-11/DSA-javascript-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
 | ------- |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/farhaan-11/DSA-javascript-/tree/master/0451-sort-characters-by-frequency) |
 | [0881-boats-to-save-people](https://github.com/farhaan-11/DSA-javascript-/tree/master/0881-boats-to-save-people) |
 | [1552-magnetic-force-between-two-balls](https://github.com/farhaan-11/DSA-javascript-/tree/master/1552-magnetic-force-between-two-balls) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/farhaan-11/DSA-javascript-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0567-permutation-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/farhaan-11/DSA-javascript-/tree/master/2351-first-letter-to-appear-twice) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/farhaan-11/DSA-javascript-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -154,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/farhaan-11/DSA-javascript-/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/farhaan-11/DSA-javascript-/tree/master/0605-can-place-flowers) |
 | [0881-boats-to-save-people](https://github.com/farhaan-11/DSA-javascript-/tree/master/0881-boats-to-save-people) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/farhaan-11/DSA-javascript-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -303,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/farhaan-11/DSA-javascript-/tree/master/0451-sort-characters-by-frequency) |
 | [1748-sum-of-unique-elements](https://github.com/farhaan-11/DSA-javascript-/tree/master/1748-sum-of-unique-elements) |
 | [2351-first-letter-to-appear-twice](https://github.com/farhaan-11/DSA-javascript-/tree/master/2351-first-letter-to-appear-twice) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/farhaan-11/DSA-javascript-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
