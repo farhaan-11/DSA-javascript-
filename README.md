@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1207-unique-number-of-occurrences](https://github.com/farhaan-11/DSA-javascript-/tree/master/1207-unique-number-of-occurrences) |
 | [1748-sum-of-unique-elements](https://github.com/farhaan-11/DSA-javascript-/tree/master/1748-sum-of-unique-elements) |
+| [2262-total-appeal-of-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/farhaan-11/DSA-javascript-/tree/master/2351-first-letter-to-appear-twice) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/farhaan-11/DSA-javascript-/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0567-permutation-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2262-total-appeal-of-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/2262-total-appeal-of-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/farhaan-11/DSA-javascript-/tree/master/2351-first-letter-to-appear-twice) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/farhaan-11/DSA-javascript-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/farhaan-11/DSA-javascript-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/farhaan-11/DSA-javascript-/tree/master/0198-house-robber) |
 | [0907-sum-of-subarray-minimums](https://github.com/farhaan-11/DSA-javascript-/tree/master/0907-sum-of-subarray-minimums) |
+| [2262-total-appeal-of-a-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/2262-total-appeal-of-a-string) |
 ## Sliding Window
 |  |
 | ------- |
