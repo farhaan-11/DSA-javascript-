@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/farhaan-11/DSA-javascript-/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/farhaan-11/DSA-javascript-/tree/master/0704-binary-search) |
+| [0706-design-hashmap](https://github.com/farhaan-11/DSA-javascript-/tree/master/0706-design-hashmap) |
 | [0735-asteroid-collision](https://github.com/farhaan-11/DSA-javascript-/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/farhaan-11/DSA-javascript-/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/farhaan-11/DSA-javascript-/tree/master/0875-koko-eating-bananas) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/farhaan-11/DSA-javascript-/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/farhaan-11/DSA-javascript-/tree/master/0567-permutation-in-string) |
+| [0706-design-hashmap](https://github.com/farhaan-11/DSA-javascript-/tree/master/0706-design-hashmap) |
 | [0904-fruit-into-baskets](https://github.com/farhaan-11/DSA-javascript-/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/farhaan-11/DSA-javascript-/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1207-unique-number-of-occurrences](https://github.com/farhaan-11/DSA-javascript-/tree/master/1207-unique-number-of-occurrences) |
@@ -212,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/farhaan-11/DSA-javascript-/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/farhaan-11/DSA-javascript-/tree/master/0303-range-sum-query-immutable) |
 | [0380-insert-delete-getrandom-o1](https://github.com/farhaan-11/DSA-javascript-/tree/master/0380-insert-delete-getrandom-o1) |
+| [0706-design-hashmap](https://github.com/farhaan-11/DSA-javascript-/tree/master/0706-design-hashmap) |
 | [0901-online-stock-span](https://github.com/farhaan-11/DSA-javascript-/tree/master/0901-online-stock-span) |
 ## Monotonic Stack
 |  |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/farhaan-11/DSA-javascript-/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/farhaan-11/DSA-javascript-/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/farhaan-11/DSA-javascript-/tree/master/0206-reverse-linked-list) |
+| [0706-design-hashmap](https://github.com/farhaan-11/DSA-javascript-/tree/master/0706-design-hashmap) |
 ## Recursion
 |  |
 | ------- |
@@ -383,4 +387,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/farhaan-11/DSA-javascript-/tree/master/0146-lru-cache) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/farhaan-11/DSA-javascript-/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
